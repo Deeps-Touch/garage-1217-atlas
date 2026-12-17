@@ -1,0 +1,78 @@
+{
+ "file": "extras/_tmp/o-su7u.glb",
+ "name": "o-su7u",
+ "ok": true,
+ "info": {
+  "file": "extras/_tmp/o-su7u.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "script_rt_dials_race.001",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "00000174135B04F8",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "black.007",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "000001744FDA06B8",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Carbon_Steel",
+    "lum": 1,
+    "col": "#ffffff"
+   }
+  ],
+  "dark": [
+   {
+    "name": "RGB_Screen_procedural",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "Black_glossy",
+    "lum": 0,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Blue_Plastic_Glossy",
+    "lum": 0,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Brushed_black_metal_brass",
+    "lum": 0.08,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    2.168,
+    1.399,
+    5.348
+   ],
+   "center": [
+    0,
+    0.582,
+    0.057
+   ],
+   "minY": -0.117
+  },
+  "tris": 469387,
+  "meshes": 119,
+  "materials": 41,
+  "textures": 45,
+  "missing": []
+ },
+ "logs": []
+}

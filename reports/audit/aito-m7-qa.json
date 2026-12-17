@@ -1,0 +1,32 @@
+{
+ "file": "cars/aito-m7.glb",
+ "name": "aito-m7",
+ "ok": true,
+ "info": {
+  "file": "cars/aito-m7.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    4.999,
+    1.739,
+    2.171
+   ],
+   "center": [
+    0.001,
+    0.867,
+    0
+   ],
+   "minY": -0.003
+  },
+  "tris": 151889,
+  "meshes": 237,
+  "materials": 55,
+  "textures": 100,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

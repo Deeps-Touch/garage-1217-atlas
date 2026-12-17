@@ -1,0 +1,78 @@
+{
+ "file": "extras/bmw-m4-gt3.glb",
+ "name": "bmw-m4-gt3",
+ "ok": true,
+ "info": {
+  "file": "extras/bmw-m4-gt3.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "GLASS",
+    "lum": 0.31,
+    "col": "#ffffff"
+   },
+   {
+    "name": "INTERIOR",
+    "lum": 0.25,
+    "col": "#ffffff"
+   },
+   {
+    "name": "FLOOR",
+    "lum": 0.22,
+    "col": "#ffffff"
+   },
+   {
+    "name": "INSIDE",
+    "lum": 0.22,
+    "col": "#ffffff"
+   },
+   {
+    "name": "BODY",
+    "lum": 0.16,
+    "col": "#ffffff"
+   }
+  ],
+  "dark": [
+   {
+    "name": "TIRE",
+    "lum": 0.1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "BODY",
+    "lum": 0.16,
+    "col": "#ffffff"
+   },
+   {
+    "name": "WHEEL",
+    "lum": 0.16,
+    "col": "#ffffff"
+   },
+   {
+    "name": "FLOOR",
+    "lum": 0.22,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    4.991,
+    1.42,
+    2.06
+   ],
+   "center": [
+    0.001,
+    0.692,
+    0
+   ],
+   "minY": -0.018
+  },
+  "tris": 721286,
+  "meshes": 136,
+  "materials": 7,
+  "textures": 26,
+  "missing": []
+ },
+ "logs": []
+}

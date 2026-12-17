@@ -1,0 +1,78 @@
+{
+ "file": "cars/maextro-s800.glb",
+ "name": "angle-maextro-s800-side",
+ "ok": true,
+ "info": {
+  "file": "cars/maextro-s800.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "X6_S800_menyx_dian",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "X6_S800_logoboli (no uv1)",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "X6_S800_zk_et_bai",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "X6_S800_zk_et_bai_fan",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "X6_S800_zk_chi",
+    "lum": 0.92,
+    "col": "#eaeaea"
+   }
+  ],
+  "dark": [
+   {
+    "name": "X6_S800_zk_biaozhi2",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "X6_S800_hpzytz_dong_zong | tinted",
+    "lum": 0.01,
+    "col": "#ffffff"
+   },
+   {
+    "name": "X6_S800_mubu_logo",
+    "lum": 0.02,
+    "col": "#5c5c5c"
+   },
+   {
+    "name": "X6_S800_zypg_dong_zong | tinted",
+    "lum": 0.02,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    5.479,
+    1.557,
+    2.229
+   ],
+   "center": [
+    -0.005,
+    0.769,
+    0
+   ],
+   "minY": -0.01
+  },
+  "tris": 220935,
+  "meshes": 445,
+  "materials": 94,
+  "textures": 153,
+  "missing": []
+ },
+ "logs": []
+}

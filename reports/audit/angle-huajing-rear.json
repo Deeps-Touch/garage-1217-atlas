@@ -1,0 +1,78 @@
+{
+ "file": "cars/huajing.glb",
+ "name": "angle-huajing-rear",
+ "ok": true,
+ "info": {
+  "file": "cars/huajing.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "Parchment • pinhole insert",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Day guide",
+    "lum": 0.98,
+    "col": "#f4fbff"
+   },
+   {
+    "name": "High beam",
+    "lum": 0.96,
+    "col": "#ebf6ff"
+   },
+   {
+    "name": "Cove lamps",
+    "lum": 0.95,
+    "col": "#fff2de"
+   },
+   {
+    "name": "Body_Paint",
+    "lum": 0.94,
+    "col": "#efefeb"
+   }
+  ],
+  "dark": [
+   {
+    "name": "Radiator shadow",
+    "lum": 0.03,
+    "col": "#060708"
+   },
+   {
+    "name": "Graphite seals",
+    "lum": 0.05,
+    "col": "#0b0c0f"
+   },
+   {
+    "name": "Arch liner",
+    "lum": 0.07,
+    "col": "#101115"
+   },
+   {
+    "name": "Obsidian gloss",
+    "lum": 0.08,
+    "col": "#11141b"
+   }
+  ],
+  "box": {
+   "size": [
+    5.28,
+    1.804,
+    2.315
+   ],
+   "center": [
+    -0.013,
+    0.901,
+    0
+   ],
+   "minY": -0.001
+  },
+  "tris": 326704,
+  "meshes": 348,
+  "materials": 44,
+  "textures": 0,
+  "missing": []
+ },
+ "logs": []
+}

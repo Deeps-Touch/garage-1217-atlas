@@ -1,0 +1,32 @@
+{
+ "file": "cars/maextro-v800.glb",
+ "name": "maextro-v800",
+ "ok": true,
+ "info": {
+  "file": "cars/maextro-v800.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    5.495,
+    1.862,
+    2.318
+   ],
+   "center": [
+    0.005,
+    0.945,
+    0
+   ],
+   "minY": 0.014
+  },
+  "tris": 229525,
+  "meshes": 350,
+  "materials": 91,
+  "textures": 129,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

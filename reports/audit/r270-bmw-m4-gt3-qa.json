@@ -1,0 +1,81 @@
+{
+ "file": "extras/bmw-m4-gt3.glb",
+ "name": "r270-bmw-m4-gt3",
+ "ok": true,
+ "info": {
+  "file": "extras/bmw-m4-gt3.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "GLASS",
+    "lum": 0.31,
+    "col": "#ffffff"
+   },
+   {
+    "name": "INTERIOR",
+    "lum": 0.25,
+    "col": "#ffffff"
+   },
+   {
+    "name": "FLOOR",
+    "lum": 0.22,
+    "col": "#ffffff"
+   },
+   {
+    "name": "INSIDE",
+    "lum": 0.22,
+    "col": "#ffffff"
+   },
+   {
+    "name": "BODY",
+    "lum": 0.16,
+    "col": "#ffffff"
+   }
+  ],
+  "dark": [
+   {
+    "name": "TIRE",
+    "lum": 0.1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "BODY",
+    "lum": 0.16,
+    "col": "#ffffff"
+   },
+   {
+    "name": "WHEEL",
+    "lum": 0.16,
+    "col": "#ffffff"
+   },
+   {
+    "name": "FLOOR",
+    "lum": 0.22,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    2.06,
+    1.42,
+    4.991
+   ],
+   "center": [
+    0,
+    0.692,
+    -0.001
+   ],
+   "minY": -0.018
+  },
+  "tris": 721286,
+  "meshes": 136,
+  "materials": 7,
+  "textures": 26,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

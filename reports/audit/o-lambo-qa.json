@@ -1,0 +1,32 @@
+{
+ "file": "extras/_tmp/o-lambo.glb",
+ "name": "o-lambo",
+ "ok": true,
+ "info": {
+  "file": "extras/_tmp/o-lambo.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    0.023,
+    0.011,
+    0.049
+   ],
+   "center": [
+    0,
+    0.005,
+    0
+   ],
+   "minY": 0
+  },
+  "tris": 211767,
+  "meshes": 987,
+  "materials": 19,
+  "textures": 17,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

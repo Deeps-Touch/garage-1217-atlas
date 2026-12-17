@@ -1,0 +1,78 @@
+{
+ "file": "cars/maextro-v800.glb",
+ "name": "angle-maextro-v800-side",
+ "ok": true,
+ "info": {
+  "file": "cars/maextro-v800.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "V800_d_xk",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "V800_logo_deng",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "V800_hsj_js",
+    "lum": 0.95,
+    "col": "#f1f1f1"
+   },
+   {
+    "name": "V800_NS_hbxdeng",
+    "lum": 0.85,
+    "col": "#dadada"
+   },
+   {
+    "name": "V800_NFC",
+    "lum": 0.79,
+    "col": "#c8c8c8"
+   }
+  ],
+  "dark": [
+   {
+    "name": "V800_NS_cmyx2",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "V800_wk_quhei",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "V800_ZY_kd_nxzong | tinted",
+    "lum": 0.02,
+    "col": "#ffffff"
+   },
+   {
+    "name": "V800_ZY_zzkdpg_nxzong | tinted",
+    "lum": 0.03,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    5.495,
+    1.86,
+    2.318
+   ],
+   "center": [
+    0.005,
+    0.944,
+    0
+   ],
+   "minY": 0.014
+  },
+  "tris": 216450,
+  "meshes": 350,
+  "materials": 91,
+  "textures": 129,
+  "missing": []
+ },
+ "logs": []
+}

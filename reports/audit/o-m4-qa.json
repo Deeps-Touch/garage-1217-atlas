@@ -1,0 +1,32 @@
+{
+ "file": "extras/_tmp/o-m4.glb",
+ "name": "o-m4",
+ "ok": true,
+ "info": {
+  "file": "extras/_tmp/o-m4.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    10.049,
+    6.685,
+    23.669
+   ],
+   "center": [
+    0,
+    3.299,
+    0.181
+   ],
+   "minY": -0.043
+  },
+  "tris": 534107,
+  "meshes": 61,
+  "materials": 29,
+  "textures": 23,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

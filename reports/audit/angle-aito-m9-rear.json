@@ -1,0 +1,78 @@
+{
+ "file": "cars/aito-m9.glb",
+ "name": "angle-aito-m9-rear",
+ "ok": true,
+ "info": {
+  "file": "cars/aito-m9.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "F2D_men_anjian_keli",
+    "lum": 0.93,
+    "col": "#ededed"
+   },
+   {
+    "name": "F2D_cheqi_jin | tinted",
+    "lum": 0.88,
+    "col": "#ffffff"
+   },
+   {
+    "name": "F2D_deng_yin3",
+    "lum": 0.87,
+    "col": "#dddddd"
+   },
+   {
+    "name": "F2D_d_keli",
+    "lum": 0.87,
+    "col": "#dddddd"
+   },
+   {
+    "name": "F2D_deng_yin5",
+    "lum": 0.86,
+    "col": "#dcdcdc"
+   }
+  ],
+  "dark": [
+   {
+    "name": "F2D_tyy_dong",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "F2D_tx_dong",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "F2D_zy_dong_zong",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "F2D_lungu_logo_hei",
+    "lum": 0,
+    "col": "#000000"
+   }
+  ],
+  "box": {
+   "size": [
+    5.266,
+    1.842,
+    2.251
+   ],
+   "center": [
+    -0.001,
+    0.919,
+    0
+   ],
+   "minY": -0.002
+  },
+  "tris": 206283,
+  "meshes": 332,
+  "materials": 91,
+  "textures": 140,
+  "missing": []
+ },
+ "logs": []
+}

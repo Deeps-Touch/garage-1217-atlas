@@ -1,0 +1,81 @@
+{
+ "file": "extras/amg-w14.glb",
+ "name": "r180-amg-w14",
+ "ok": true,
+ "info": {
+  "file": "extras/amg-w14.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "erslight.001",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "driver_color",
+    "lum": 0.91,
+    "col": "#e1fe21"
+   },
+   {
+    "name": "mercedes_number",
+    "lum": 0.88,
+    "col": "#ffffff"
+   },
+   {
+    "name": "mercedes_decal",
+    "lum": 0.86,
+    "col": "#ffffff"
+   },
+   {
+    "name": "mirror",
+    "lum": 0.58,
+    "col": "#ffffff"
+   }
+  ],
+  "dark": [
+   {
+    "name": "cockpit",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "TCAM",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "SW_BLACK",
+    "lum": 0.01,
+    "col": "#030303"
+   },
+   {
+    "name": "SW_MONITOR_BACK",
+    "lum": 0.01,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    2.012,
+    1.189,
+    5.63
+   ],
+   "center": [
+    0,
+    0.596,
+    -0.325
+   ],
+   "minY": 0.001
+  },
+  "tris": 144583,
+  "meshes": 210,
+  "materials": 33,
+  "textures": 27,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

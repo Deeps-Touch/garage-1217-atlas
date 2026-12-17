@@ -1,0 +1,32 @@
+{
+ "file": "cars/huajing.glb",
+ "name": "huajing",
+ "ok": true,
+ "info": {
+  "file": "cars/huajing.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    5.28,
+    1.804,
+    2.315
+   ],
+   "center": [
+    -0.013,
+    0.901,
+    0
+   ],
+   "minY": -0.001
+  },
+  "tris": 326704,
+  "meshes": 348,
+  "materials": 44,
+  "textures": 0,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

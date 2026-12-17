@@ -1,0 +1,81 @@
+{
+ "file": "cars/xiaomi-yu7.glb",
+ "name": "xiaomi-yu7",
+ "ok": true,
+ "info": {
+  "file": "cars/xiaomi-yu7.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "Mirrors",
+    "lum": 0.91,
+    "col": "#e7e7e7"
+   },
+   {
+    "name": "tyre_3",
+    "lum": 0.9,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Caliper_C2",
+    "lum": 0.86,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Caliper_C1",
+    "lum": 0.86,
+    "col": "#ffffff"
+   },
+   {
+    "name": "dark_Gray_Map",
+    "lum": 0.76,
+    "col": "#ffffff"
+   }
+  ],
+  "dark": [
+   {
+    "name": "Black_Mat",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "Windows",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "INT_Roof",
+    "lum": 0.06,
+    "col": "#ffffff"
+   },
+   {
+    "name": "INT_Trunk_E",
+    "lum": 0.13,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    4.739,
+    1.508,
+    2.027
+   ],
+   "center": [
+    0,
+    0.799,
+    0
+   ],
+   "minY": 0.045
+  },
+  "tris": 192067,
+  "meshes": 128,
+  "materials": 30,
+  "textures": 20,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

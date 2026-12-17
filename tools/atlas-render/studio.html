@@ -1,0 +1,110 @@
+﻿<!doctype html>
+<html><head><meta charset="utf-8"><title>Atlas studio render</title><link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#e9e7e2}
+#c{width:100vw;height:100vh;display:block}
+#hud{position:fixed;left:12px;top:10px;font:12px/1.4 Consolas,monospace;color:#222;white-space:pre;background:rgba(255,255,255,.6);padding:4px 8px;border-radius:4px}
+body.clean #hud{display:none}
+</style>
+<script type="importmap">{"imports":{"three":"/deps/three/build/three.module.js","three/addons/":"/deps/three/examples/jsm/"}}</script>
+</head><body><canvas id="c"></canvas><div id="hud">loading…</div>
+<script type="module">
+import * as THREE from 'three'
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
+import { MeshoptDecoder } from '/deps/three/examples/jsm/libs/meshopt_decoder.module.js'
+const q = new URLSearchParams(location.search)
+const file = q.get('file')
+const yawDeg = Number(q.get('yaw') || 0)   // rotate camera around car; 0 = camera at (-x,+z) front-left 3/4 if nose -X
+const pitchDeg = Number(q.get('pitch') || 13)
+const zoom = Number(q.get('zoom') || 1)
+const bg = q.get('bg') || 'light' // light | dark
+const wm = q.get('wm') || '1'
+const canvas = document.getElementById('c')
+const hud = document.getElementById('hud')
+if (wm === '0') document.body.classList.add('clean')
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true, alpha: false })
+renderer.setPixelRatio(1); renderer.setSize(innerWidth, innerHeight, false)
+renderer.outputColorSpace = THREE.SRGBColorSpace
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.02
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap
+const scene = new THREE.Scene()
+const LIGHT = bg !== 'dark'
+scene.background = new THREE.Color(LIGHT ? 0xe8e6e1 : 0x11151b)
+const pmrem = new THREE.PMREMGenerator(renderer)
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.035).texture
+scene.environmentIntensity = LIGHT ? 0.72 : 0.86
+// gradient backdrop via large sphere for warm floor-to-wall falloff
+const sky = new THREE.Mesh(new THREE.SphereGeometry(90, 32, 16), new THREE.ShaderMaterial({
+  side: THREE.BackSide, depthWrite: false,
+  uniforms: { top: { value: new THREE.Color(LIGHT ? 0xf1efea : 0x1a2029) }, bottom: { value: new THREE.Color(LIGHT ? 0xe6e2db : 0x0a0c11) } },
+  vertexShader: 'varying vec3 p; void main(){ p=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+  fragmentShader: 'varying vec3 p; uniform vec3 top; uniform vec3 bottom; void main(){ float h=smoothstep(-0.28,0.55,normalize(p).y); gl_FragColor=vec4(mix(bottom,top,h),1.0); }'
+}))
+scene.add(sky)
+const hemi = new THREE.HemisphereLight(0xfffaf2, LIGHT ? 0x8d867a : 0x24262b, LIGHT ? 0.55 : 0.35); scene.add(hemi)
+const key = new THREE.DirectionalLight(0xfff4e4, LIGHT ? 2.2 : 2.0); key.position.set(-5, 8, 5.5)
+key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.camera.near = 0.5; key.shadow.camera.far = 40
+key.shadow.camera.left = -7; key.shadow.camera.right = 7; key.shadow.camera.top = 7; key.shadow.camera.bottom = -7
+key.shadow.bias = -0.0003; key.shadow.normalBias = 0.03; key.shadow.radius = 4
+scene.add(key); scene.add(key.target)
+const rim = new THREE.DirectionalLight(LIGHT ? 0xdce8ff : 0xa6c2ff, LIGHT ? 1.35 : 2.4); rim.position.set(6, 5, -6); scene.add(rim)
+const fill = new THREE.DirectionalLight(0xffffff, LIGHT ? 0.9 : 0.5); fill.position.set(2, 3, 8); scene.add(fill)
+const camera = new THREE.PerspectiveCamera(30, innerWidth / innerHeight, 0.05, 300)
+const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder)
+const info = { file, errors: [], status: 'loading' }
+window.__qa = info
+try {
+  const gltf = await loader.loadAsync('/models/' + file + (q.get('v') ? '?v=' + q.get('v') : ''), (e) => { if (e.total) hud.textContent = 'loading ' + Math.round(e.loaded / e.total * 100) + '%' })
+  const model = gltf.scene
+  // apply incoming yaw if the model was built with corrected forward: yawPass=deg to rotate model around Y for QA
+  const modelYaw = Number(q.get('modelYaw') || 0) * Math.PI / 180
+  const pivot = new THREE.Group(); pivot.add(model); pivot.rotation.y = modelYaw; scene.add(pivot)
+  let tris = 0, meshes = 0, mats = new Set(), textures = new Set(), missing = [], matsUniq = new Map()
+  const brightnessAll = []
+  model.traverse((o) => { if (o.isMesh) { meshes++; o.castShadow = true; o.receiveShadow = true; const g = o.geometry; tris += g.index ? g.index.count / 3 : g.attributes.position.count / 3; const ms = Array.isArray(o.material) ? o.material : [o.material]; for (const m of ms) { mats.add(m.name); matsUniq.set(m.uuid, m); for (const k of ['map','normalMap','roughnessMap','metalnessMap','aoMap','emissiveMap','clearcoatMap','clearcoatNormalMap','clearcoatRoughnessMap','transmissionMap','thicknessMap','sheenColorMap','specularIntensityMap','specularColorMap']) if (m[k]) { textures.add(m[k].uuid); if (!m[k].image) missing.push(m.name + '.' + k) } } } })
+  pivot.updateMatrixWorld(true)
+  // roughness: one sample pixel of the average base color per material -> rough mean brightness
+  for (const mat of matsUniq.values()) {
+    let lum = null
+    try {
+      const c = mat.color ? mat.color.clone().convertLinearToSRGB() : null
+      let base = c ? 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b : 0.5
+      if (mat.map && mat.map.image) {
+        try {
+          const im = mat.map.image; const cv = document.createElement('canvas'); cv.width = 24; cv.height = 24; const cx = cv.getContext('2d'); cx.drawImage(im, 0, 0, 24, 24); const d = cx.getImageData(0, 0, 24, 24).data; let a = 0, n = 0; for (let j = 0; j < d.length; j += 4) { if (d[j+3] > 20) { a += 0.2126 * d[j] + 0.7152 * d[j+1] + 0.0722 * d[j+2]; n++ } } if (n) base *= (a / n) / 255
+        } catch {}
+      }
+      lum = base
+    } catch {}
+    if (lum !== null) brightnessAll.push({ name: mat.name, lum: +lum.toFixed(2), col: mat.color ? '#' + mat.color.getHexString() : '' })
+  }
+  info.bright = brightnessAll.slice().sort((a, b) => b.lum - a.lum).slice(0, 5)
+  info.dark = brightnessAll.slice().sort((a, b) => a.lum - b.lum).slice(0, 4)
+  const box = new THREE.Box3().setFromObject(pivot)
+  const size = box.getSize(new THREE.Vector3()); const center = box.getCenter(new THREE.Vector3())
+  info.box = { size: size.toArray().map(v => +v.toFixed(3)), center: center.toArray().map(v => +v.toFixed(3)), minY: +box.min.y.toFixed(3) }
+  info.tris = Math.round(tris); info.meshes = meshes; info.materials = mats.size; info.textures = textures.size; info.missing = missing
+  // floor: subtle shadow catcher (ShadowMaterial) over background-colored ground for clean studio look
+  const ground = new THREE.Mesh(new THREE.CircleGeometry(80, 96), new THREE.MeshStandardMaterial({ color: LIGHT ? 0xe6e2db : 0x0e1218, roughness: 0.96, metalness: 0 }))
+  ground.rotation.x = -Math.PI / 2; ground.position.y = box.min.y - 0.002; ground.receiveShadow = true; scene.add(ground)
+  // position camera: nose assumed -X. Camera spherical around center. theta measured from -X toward +Z: (-cos(theta), +sin(theta)) gives front-left 3/4 at theta ~ 39deg.
+  const L = Math.max(size.x, size.z, 2.0); const H = Math.max(size.y, 0.8)
+  const theta = yawDeg * Math.PI / 180, phi = pitchDeg * Math.PI / 180
+  const dist = (L * 1.48 + 1.4) * zoom
+  const target = new THREE.Vector3(center.x, center.y * 0.94, center.z)
+  camera.position.set(target.x - Math.cos(theta) * Math.cos(phi) * dist, target.y + Math.sin(phi) * dist, target.z + Math.sin(theta) * Math.cos(phi) * dist)
+  camera.lookAt(target)
+  camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix()
+  // key light follows
+  key.position.set(target.x - L * 0.9, box.min.y + Math.max(7, H * 4), target.z + L * 1.0); key.target.position.copy(target); key.target.updateMatrixWorld()
+  rim.position.set(target.x + L * 1.1, box.min.y + H * 3.5, target.z - L * 1.1)
+  // two frames to let textures/shadow settle
+  renderer.render(scene, camera); renderer.render(scene, camera)
+  info.status = 'rendered'
+  hud.textContent = `${file} | tris ${info.tris} | mats ${info.materials} | tex ${info.textures} | bbox ${size.toArray().map(v=>v.toFixed(2)).join(' x ')} | missing ${missing.length}`
+  window.__qaReady = true
+} catch (e) {
+  info.status = 'error'; info.errors.push(String(e?.stack || e)); hud.textContent = 'ERROR ' + (e?.message || e); window.__qaReady = true
+}
+</script></body></html>

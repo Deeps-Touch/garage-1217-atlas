@@ -1,0 +1,78 @@
+{
+ "file": "extras/lamborghini-aventador.glb",
+ "name": "lamborghini-aventador",
+ "ok": true,
+ "info": {
+  "file": "extras/lamborghini-aventador.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "Lamborghini_AventadorSVJRewardRecycled_2019ManufacturerPlateA_Material",
+    "lum": 0.89,
+    "col": "#ffffff"
+   },
+   {
+    "name": "ORANGE_GLASS",
+    "lum": 0.58,
+    "col": "#d48a37"
+   },
+   {
+    "name": "Lamborghini_AventadorSVJRewardRecycled_2019LightA_Material",
+    "lum": 0.43,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Lamborghini_AventadorSVJRewardRecycled_2019SeatBelt_Material",
+    "lum": 0.42,
+    "col": "#6b6b6b"
+   },
+   {
+    "name": "Lamborghini_AventadorSVJRewardRecycled_2019Grille2A_Material",
+    "lum": 0.37,
+    "col": "#ffffff"
+   }
+  ],
+  "dark": [
+   {
+    "name": "Lamborghini_AventadorSVJRewardRecycled_2019Window_Material",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "Lamborghini_AventadorSVJRewardRecycled_2019Base_Material",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "PAINT_BLACK",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "PAINT_BLACK",
+    "lum": 0,
+    "col": "#000000"
+   }
+  ],
+  "box": {
+   "size": [
+    2.319,
+    1.141,
+    5.043
+   ],
+   "center": [
+    0,
+    0.557,
+    0.023
+   ],
+   "minY": -0.013
+  },
+  "tris": 101051,
+  "meshes": 987,
+  "materials": 19,
+  "textures": 17,
+  "missing": []
+ },
+ "logs": []
+}

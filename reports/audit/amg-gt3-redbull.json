@@ -1,0 +1,78 @@
+{
+ "file": "extras/amg-gt3-redbull.glb",
+ "name": "amg-gt3-redbull",
+ "ok": true,
+ "info": {
+  "file": "extras/amg-gt3-redbull.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "WorldGridMaterial",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "MI_Mercedes_AMG_GT3_Evo_Interactive_Lights",
+    "lum": 0.87,
+    "col": "#ffffff"
+   },
+   {
+    "name": "MI_Mercedes_AMG_GT3_Evo_Interior_Stickers",
+    "lum": 0.77,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Screws_Share",
+    "lum": 0.54,
+    "col": "#ffffff"
+   },
+   {
+    "name": "MI_Mercedes_AMG_GT3_Evo_Suspension_Inst",
+    "lum": 0.43,
+    "col": "#ffffff"
+   }
+  ],
+  "dark": [
+   {
+    "name": "MI_Mercedes_AMG_GT3_Evo_Cockpit_Screen",
+    "lum": 0.05,
+    "col": "#ffffff"
+   },
+   {
+    "name": "MI_Vehicle_Windows_Stickers",
+    "lum": 0.07,
+    "col": "#111111"
+   },
+   {
+    "name": "MI_Mercedes_AMG_GT3_Evo_windows_Glass_Inst",
+    "lum": 0.09,
+    "col": "#ffffff"
+   },
+   {
+    "name": "MI_Mercedes_AMG_GT3_Evo_Tyre_Inst",
+    "lum": 0.11,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    4.645,
+    1.24,
+    2.052
+   ],
+   "center": [
+    -0.053,
+    0.622,
+    0
+   ],
+   "minY": 0.002
+  },
+  "tris": 183938,
+  "meshes": 57,
+  "materials": 32,
+  "textures": 41,
+  "missing": []
+ },
+ "logs": []
+}

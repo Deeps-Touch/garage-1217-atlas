@@ -1,0 +1,78 @@
+{
+ "file": "extras/xiaomi-skynomad.glb",
+ "name": "angle-xiaomi-skynomad-rear",
+ "ok": true,
+ "info": {
+  "file": "extras/xiaomi-skynomad.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "doorLockCatch_MT_Gray__noUV",
+    "lum": 0.88,
+    "col": "#dde1e5"
+   },
+   {
+    "name": "carPlastic_MT_BrilliantSilver_1",
+    "lum": 0.76,
+    "col": "#c2c1c1"
+   },
+   {
+    "name": "carBody_MT_MountainBlue",
+    "lum": 0.72,
+    "col": "#a7bbc4"
+   },
+   {
+    "name": "carPaint_sameColor_MT",
+    "lum": 0.72,
+    "col": "#a7bbc4"
+   },
+   {
+    "name": "carFenderSideCover_MT_Silver",
+    "lum": 0.69,
+    "col": "#aeb1b7"
+   }
+  ],
+  "dark": [
+   {
+    "name": "carGlass_front_1_MT_Back_1",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "carBrakeDisc_Front_MT | tinted",
+    "lum": 0.08,
+    "col": "#ffffff"
+   },
+   {
+    "name": "carInternal_PassengerSeatSafetyBelt_MT",
+    "lum": 0.13,
+    "col": "#ffffff"
+   },
+   {
+    "name": "carInternal_PassengerSeatBack_MT",
+    "lum": 0.14,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    5.286,
+    2.572,
+    2.244
+   ],
+   "center": [
+    0,
+    1.286,
+    0
+   ],
+   "minY": 0
+  },
+  "tris": 187797,
+  "meshes": 200,
+  "materials": 61,
+  "textures": 26,
+  "missing": []
+ },
+ "logs": []
+}

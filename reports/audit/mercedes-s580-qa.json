@@ -1,0 +1,32 @@
+{
+ "file": "extras/mercedes-s580.glb",
+ "name": "mercedes-s580",
+ "ok": true,
+ "info": {
+  "file": "extras/mercedes-s580.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    2.126,
+    1.56,
+    5.527
+   ],
+   "center": [
+    0.011,
+    0.57,
+    -0.022
+   ],
+   "minY": -0.209
+  },
+  "tris": 154734,
+  "meshes": 56,
+  "materials": 26,
+  "textures": 15,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

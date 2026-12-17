@@ -1,0 +1,32 @@
+{
+ "file": "extras/_tmp/porsche-992-gt3r.glb",
+ "name": "flat-porsche-992-gt3r",
+ "ok": true,
+ "info": {
+  "file": "extras/_tmp/porsche-992-gt3r.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    0.02,
+    0.013,
+    0.048
+   ],
+   "center": [
+    0,
+    0.006,
+    0
+   ],
+   "minY": 0
+  },
+  "tris": 186026,
+  "meshes": 151,
+  "materials": 30,
+  "textures": 29,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

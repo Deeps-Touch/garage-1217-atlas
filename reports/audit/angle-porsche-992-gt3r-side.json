@@ -1,0 +1,78 @@
+{
+ "file": "extras/porsche-992-gt3r.glb",
+ "name": "angle-porsche-992-gt3r-side",
+ "ok": true,
+ "info": {
+  "file": "extras/porsche-992-gt3r.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "EXT_Windows",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "INT_Glass",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "PHISICS_DASH",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "EXT_RIM",
+    "lum": 0.91,
+    "col": "#e7e7e7"
+   },
+   {
+    "name": "EXT_RIM_0",
+    "lum": 0.91,
+    "col": "#e7e7e7"
+   }
+  ],
+  "dark": [
+   {
+    "name": "DISPLAY_SAS",
+    "lum": 0.07,
+    "col": "#ffffff"
+   },
+   {
+    "name": "EXT_Grid_2",
+    "lum": 0.08,
+    "col": "#ffffff"
+   },
+   {
+    "name": "EXT_Banner",
+    "lum": 0.09,
+    "col": "#ffffff"
+   },
+   {
+    "name": "DISPLAY",
+    "lum": 0.11,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    2.315,
+    1.417,
+    5.388
+   ],
+   "center": [
+    0.006,
+    0.731,
+    0
+   ],
+   "minY": 0.023
+  },
+  "tris": 163380,
+  "meshes": 151,
+  "materials": 30,
+  "textures": 29,
+  "missing": []
+ },
+ "logs": []
+}

@@ -1,0 +1,15 @@
+import * as THREE from '/deps/three/build/three.module.js'
+import { GLTFLoader } from '/deps/three/examples/jsm/loaders/GLTFLoader.js'
+import { MeshoptDecoder } from '/deps/three/examples/jsm/libs/meshopt_decoder.module.js'
+const q = new URLSearchParams(location.search)
+const file = q.get('file')
+const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder)
+const g = await loader.loadAsync('/models/' + file)
+const root = g.scene
+root.updateMatrixWorld(true)
+const box = new THREE.Box3().setFromObject(root)
+const worldMeshes = []
+root.traverse(o => { if (o.isMesh) { const b=new THREE.Box3().setFromObject(o); const s=b.getSize(new THREE.Vector3()); worldMeshes.push({ n:o.name, parent:o.parent?.name, s:s.toArray().map(v=>+v.toFixed(3)), min:b.min.toArray().map(v=>+v.toFixed(2)), max:b.max.toArray().map(v=>+v.toFixed(2)), vs:o.geometry.attributes.position.count, tris:Math.round((o.geometry.index?o.geometry.index.count:o.geometry.attributes.position.count)/3), visible:o.visible, ps:o.parent?.scale?.toArray().map(v=>+v.toFixed(4)) }) } })
+const big = worldMeshes.sort((a,b)=>Math.max(...b.s)-Math.max(...a.s)).slice(0,14)
+window.__qa = { status:'ok', box:box.getSize(new THREE.Vector3()).toArray().map(v=>+v.toFixed(2)), n:worldMeshes.length, big, sample:worldMeshes.slice(0,4) }
+window.__qaReady = true

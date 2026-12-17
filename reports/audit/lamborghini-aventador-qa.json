@@ -1,0 +1,32 @@
+{
+ "file": "extras/lamborghini-aventador.glb",
+ "name": "lamborghini-aventador",
+ "ok": true,
+ "info": {
+  "file": "extras/lamborghini-aventador.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    2.319,
+    1.141,
+    5.043
+   ],
+   "center": [
+    0,
+    0.557,
+    0.023
+   ],
+   "minY": -0.013
+  },
+  "tris": 101051,
+  "meshes": 987,
+  "materials": 19,
+  "textures": 17,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

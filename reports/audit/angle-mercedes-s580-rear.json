@@ -1,0 +1,78 @@
+{
+ "file": "extras/mercedes-s580.glb",
+ "name": "angle-mercedes-s580-rear",
+ "ok": true,
+ "info": {
+  "file": "extras/mercedes-s580.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "Mphong20SG1",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Mphong22SG1",
+    "lum": 0.95,
+    "col": "#f1f1f1"
+   },
+   {
+    "name": "Mphong17SG1",
+    "lum": 0.89,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Mphong6SG1",
+    "lum": 0.84,
+    "col": "#e7d6b1"
+   },
+   {
+    "name": "Mphong18SG1",
+    "lum": 0.79,
+    "col": "#d9c9ad"
+   }
+  ],
+  "dark": [
+   {
+    "name": "Mphong5SG1",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "Mphong13SG1",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "Mphong8SG1",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "Mphong9SG1",
+    "lum": 0,
+    "col": "#000000"
+   }
+  ],
+  "box": {
+   "size": [
+    2.126,
+    1.56,
+    5.527
+   ],
+   "center": [
+    0.011,
+    0.57,
+    -0.022
+   ],
+   "minY": -0.209
+  },
+  "tris": 154734,
+  "meshes": 56,
+  "materials": 26,
+  "textures": 15,
+  "missing": []
+ },
+ "logs": []
+}

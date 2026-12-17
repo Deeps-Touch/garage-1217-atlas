@@ -1,0 +1,78 @@
+{
+ "file": "cars/aito-m7.glb",
+ "name": "angle-aito-m7-rear",
+ "ok": true,
+ "info": {
+  "file": "cars/aito-m7.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "Palette_03_F1A_db_logo",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "F1A_logo",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "F1A_sc_yin",
+    "lum": 0.92,
+    "col": "#eaeaea"
+   },
+   {
+    "name": "F1A_shachepan",
+    "lum": 0.74,
+    "col": "#ffffff"
+   },
+   {
+    "name": "F1A_zk_boli",
+    "lum": 0.67,
+    "col": "#aaaaaa"
+   }
+  ],
+  "dark": [
+   {
+    "name": "F1A_ding_bu_hei",
+    "lum": 0.04,
+    "col": "#ffffff"
+   },
+   {
+    "name": "F1A_zk_dong_hei",
+    "lum": 0.08,
+    "col": "#6a6a6a"
+   },
+   {
+    "name": "F1A_d_k_hei | tinted",
+    "lum": 0.08,
+    "col": "#ffffff"
+   },
+   {
+    "name": "F1A_cheqi_xh_lan | tinted",
+    "lum": 0.09,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    4.999,
+    1.739,
+    2.171
+   ],
+   "center": [
+    0.001,
+    0.867,
+    0
+   ],
+   "minY": -0.003
+  },
+  "tris": 151889,
+  "meshes": 237,
+  "materials": 55,
+  "textures": 100,
+  "missing": []
+ },
+ "logs": []
+}

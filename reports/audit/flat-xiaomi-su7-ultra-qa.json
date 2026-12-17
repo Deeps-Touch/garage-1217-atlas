@@ -1,0 +1,32 @@
+{
+ "file": "extras/_tmp/xiaomi-su7-ultra.glb",
+ "name": "flat-xiaomi-su7-ultra",
+ "ok": true,
+ "info": {
+  "file": "extras/_tmp/xiaomi-su7-ultra.glb",
+  "errors": [],
+  "status": "rendered",
+  "box": {
+   "size": [
+    2.167,
+    1.398,
+    5.345
+   ],
+   "center": [
+    0,
+    0.582,
+    0.055
+   ],
+   "minY": -0.117
+  },
+  "tris": 221165,
+  "meshes": 119,
+  "materials": 22,
+  "textures": 35,
+  "missing": []
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "warning: THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+ ]
+}

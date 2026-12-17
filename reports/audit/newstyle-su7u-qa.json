@@ -1,0 +1,78 @@
+{
+ "file": "extras/xiaomi-su7-ultra.glb",
+ "name": "newstyle-su7u",
+ "ok": true,
+ "info": {
+  "file": "extras/xiaomi-su7-ultra.glb",
+  "errors": [],
+  "status": "rendered",
+  "bright": [
+   {
+    "name": "script_rt_dials_race.001",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "00000174135B04F8",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "000001744FDA06B8",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Carbon_Steel",
+    "lum": 1,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Procedural_Carbon_Fiber",
+    "lum": 1,
+    "col": "#ffffff"
+   }
+  ],
+  "dark": [
+   {
+    "name": "RGB_Screen_procedural",
+    "lum": 0,
+    "col": "#000000"
+   },
+   {
+    "name": "Black_glossy",
+    "lum": 0,
+    "col": "#010101"
+   },
+   {
+    "name": "Blue_Plastic_Glossy",
+    "lum": 0,
+    "col": "#ffffff"
+   },
+   {
+    "name": "Brushed_black_metal_brass",
+    "lum": 0.08,
+    "col": "#ffffff"
+   }
+  ],
+  "box": {
+   "size": [
+    5.345,
+    1.398,
+    2.167
+   ],
+   "center": [
+    0.055,
+    0.582,
+    0
+   ],
+   "minY": -0.117
+  },
+  "tris": 221165,
+  "meshes": 119,
+  "materials": 22,
+  "textures": 35,
+  "missing": []
+ },
+ "logs": []
+}

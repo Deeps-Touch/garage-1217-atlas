@@ -1,0 +1,16 @@
+{
+ "file": "extras/xiaomi-yu7.glb",
+ "name": "rot-xiaomi-yu7",
+ "ok": true,
+ "info": {
+  "file": "extras/xiaomi-yu7.glb",
+  "errors": [
+   "Error: fetch for \"http://127.0.0.1:8791/models/extras/xiaomi-yu7.glb?v=1797502245497\" responded with 404: Not Found\n    at http://127.0.0.1:8791/deps/three/build/three.core.js:45704:12"
+  ],
+  "status": "error"
+ },
+ "logs": [
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ]
+}

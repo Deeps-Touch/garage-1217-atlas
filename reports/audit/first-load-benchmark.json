@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-17T10:35:46.014Z",
+  "atlasUrl": "http://127.0.0.1:7336/",
+  "mainUrl": "https://deeps-touch.github.io/garage-1217/",
+  "runs": [
+    {
+      "label": "atlas",
+      "wallMs": 5322,
+      "cdpEncodedBytes": 3669933,
+      "glbs": [
+        {
+          "name": "huajing.glb",
+          "compressedBytes": 221,
+          "transferBytes": null,
+          "cache": false
+        }
+      ],
+      "resTypes": {
+        "text/html": 1,
+        "text/css": 1,
+        "text/javascript": 1,
+        "image/webp": 15,
+        "font/woff2": 4,
+        "model/gltf-binary": 1,
+        "image/svg+xml": 1
+      },
+      "perf": {
+        "resources": 23,
+        "transferSizeSum": 3671057,
+        "decodedBodySizeSum": 3664157
+      }
+    },
+    {
+      "label": "main",
+      "wallMs": 6004,
+      "cdpEncodedBytes": 22271698,
+      "glbs": [
+        {
+          "name": "car.glb",
+          "compressedBytes": 207,
+          "transferBytes": 6569952,
+          "cache": false
+        }
+      ],
+      "resTypes": {
+        "text/html": 1,
+        "text/css": 1,
+        "application/javascript": 1,
+        "image/webp": 24,
+        "font/woff2": 3,
+        "application/octet-stream": 1,
+        "image/svg+xml": 1,
+        "model/gltf-binary": 1
+      },
+      "perf": {
+        "resources": 32,
+        "transferSizeSum": 22260791,
+        "decodedBodySizeSum": 28385320
+      }
+    }
+  ]
+}

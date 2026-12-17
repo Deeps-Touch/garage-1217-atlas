@@ -79,3 +79,12 @@
 约 **6.1 倍** 的首屏传输差（22.26 / 3.67）。**注意**：主站首屏展示的是当前「绯红终章」痛车高模，而图鉴是原色轻量静态件；两者功能/精度目标不同，这不是等精度优劣测试。主站还提供完整车库与赛道，二者是互补差异，不删减主站。
 
 本机本地 HTTP 导航→3D 就绪（12 次独立导航）见上表 0.5–6.0 s；公网首屏显示主站全部依赖下载完毕约 6.0 s / 图鉴本地约 5.3 s（后者含脚本固定等待 5 s 后再统计，所以不要拿这两个 wallMs 做速度比）。最终以传输字节数作公平对照，并保留原始 JSON 可复查。
+
+## 线上部署复核（2026-12-17）
+
+- 独立仓库：https://github.com/Deeps-Touch/garage-1217-atlas （public，main）。提交 `93ad6850c8a65735ab59c48cf28de53d6ffc0e8b` 包含最终站点与验证说明。
+- GitHub Pages：legacy 从 main 根目录发布，状态 `built`，HTTPS 强制开启；线上首页引用的 JS `index-BsK0QZZY.js` / CSS `index-CYeJyU5R.css` 与本机 `app/dist` 完全同名同大小。
+- **线上真实 Chrome 复测**：12/12 辆车 `?car=<id>` 逐个加载成功；首屏网络仅 1 个 GLB（huajing.glb）；控制台 0 错误。线上首次就绪约 0.50–6.56 s（含本地到 GitHub Pages 的 CDN 路径延迟；小米 SU7 Ultra 最长 6.56 s）。
+- 线上桌面 1440 全页 / 关于弹窗 / 海报弹窗 / 搜索“lambo”→1 辆 / 分类「赛车」→3 辆 / 键盘导航均通过；线上手机 390×844（小米 SU7 Ultra）3D 加载成功、目录抽屉可打开、0 页面异常。
+- 浏览器线上截图：`reports/shots/live-hub.png`、`live-aito-m9.png`、`live-xiaomi-skynomad.png`、`live-full.png`、`live-mobile.png`、`live-mobile-list.png`、`live-about.png`、`live-poster-modal.png`。
+- 主站继续在线 https://deeps-touch.github.io/garage-1217/ ，其仓库 `Deeps-Touch/garage-1217` 与旧项目未改。主站本地修复启动器已在 7327 实测：服务已运行时再次运行 CMD，直接打印复用地址并 exit 0（不再 EADDRINUSE）。
